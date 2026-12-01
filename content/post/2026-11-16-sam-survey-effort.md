@@ -90,7 +90,7 @@ When it comes to reporting efforts, you need to specify:
 
 * The **effort** **value** and **units** (for example, the number of traps deployed for a site)
 * The **method** used to determine the **survey efforts**, this is an extension of the protocol, but it focuses specifically on the elements relating to effort. You can be very specific here with numbers, durations, etc.
-* The** people who performed the survey** and sampling (this gives the credit to people who work in the fields but also helps aggregation and comparison, if the same person performed the sampling, you would expect less variation).
+* The **people who performed the survey** and sampling (this gives the credit to people who work in the fields but also helps aggregation and comparison, if the same person performed the sampling, you would expect less variation).
 
 As usual, is [here](https://gbif.box.com/s/a7rqbtdhl2l1utu2rgpltkup43mj8j7y) a downloadable cheat sheet I prepared as well as Sam’s sheet.
 
