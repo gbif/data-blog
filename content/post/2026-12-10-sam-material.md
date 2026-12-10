@@ -54,3 +54,26 @@ Now, for today’s topic: material samples and specimens!
 
 <img align="center" src="/post/2026-12-10-sam-material/sam_jule_presents.png" alt="Sam discovered presents under the tree">
 
+Not all surveys aim to collect physical material. Many protocols rely on sightings, recordings or catch and release to determine the presence and identity of a given species.
+
+If this is the case for your survey, all you have to do is specify that no material sample was collected and call it a day.
+
+For people who are collecting materials, you need to think about:
+
+* The type of material collected
+* Who collected the material
+* Who is responsible for the material after collection
+* Whether this material is stored and accessioned in an institution (for example specimens in a museum)
+* Whether the material is digitized
+* Whether the material is sequenced
+* The relationships between different materials and between material and measurements
+
+<img align="center" src="/post/2026-12-10-sam-material/Sam-confused.png" alt="Sam is confused" width="300"/>
+
+Let’s imagine for a moment that you are an adventurer. And your quest is to format and share complete data about the material you collected.
+
+Along the way, you might have to make a few detours and complete side quests. For example, if your material is sequenced, we have a whole set of recommendations on how to share the sequence-related information on GBIF.
+
+Instead of putting all the modelling at the end as I have done previously, I will go through each aspect as I introduce the various “side quests” of data modelling. Don’t forget to check the summary at the end!
+
+
