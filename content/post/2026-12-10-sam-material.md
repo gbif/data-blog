@@ -76,4 +76,31 @@ Along the way, you might have to make a few detours and complete side quests. Fo
 
 Instead of putting all the modelling at the end as I have done previously, I will go through each aspect as I introduce the various “side quests” of data modelling. Don’t forget to check the summary at the end!
 
+<img align="center" src="/post/2026-12-10-sam-material/No-sample.png" alt="No material collected" width="300"/>
+
+## If no material was collected
+
+In the Darwin Core Archive (**DwC-A**) model, when no material is collected, you can use the **Humbolt extension** field [hasMaterialSamples](https://rs.tdwg.org/eco/terms/hasMaterialSamples) = False. See [this part](https://docs.gbif.org/guide-publishing-survey-data/en/#material-samples) of Kate’s guide. And here is an example below.
+
+<img align="center" src="/post/2026-12-10-sam-material/no-material-DwC-A.png" alt="Modelling no sample collected in DwC-A">
+
+In the Darwin Core Data Package (**DwC-DP**) model, you can use the same field ([hasMaterialSamples](https://dwc.tdwg.org/dwc-dp/qrg/#Survey__hasMaterialSamples) = False) in the **Survey** table.
+See this example:
+
+<img align="center" src="/post/2026-12-10-sam-material/no-material-DwC-DP.png" alt="Modelling no sample collected in DwC-DP">
+
+Then you have completed your quest! (At least when it comes to modelling data about material).
+
+<img align="center" src="/post/2026-12-10-sam-material/bycatch.png" alt="Sam collected material (sometimes it is bycatch)" width="300"/>
+
+## If material was collected
+
+You need to set [hasMaterialSamples](https://rs.tdwg.org/eco/terms/hasMaterialSamples) = True in **Humboldt extension** in **DwC-A**.
+
+Please use [materialEntityType](https://dwc.tdwg.org/list/#dwc_materialEntityType) to specify the type of material collected in the **Humboldt extension** in **DwC-A**. The types of samples could describe whole specimens, environmental samples, feathers, etc. There is currently no controlled vocabulary for this field.
+
+Don’t forget to document who collected the samples (see [our blogpost on protocols](https://data-blog.gbif.org/post/sam-survey-protocol/) for more information).
+
+Note that the fields have the same names in the **survey** table in **DwC-DP**.
+
 
