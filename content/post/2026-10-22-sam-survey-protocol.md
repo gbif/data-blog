@@ -113,7 +113,7 @@ For all the other terms, see the following mapping in the **Humboldt extension**
 
 <img align="center" src="/post/2026-10-22-sam-survey-protocol/spider_eating_samples.png" alt="Sample glutton" width="300"/>
 
-Modelling the information the **Darwin Core Data Package** (DwC-DP) will be similar. Everything can be included the survey table. The mapping is the same as DwC-A since the [survey](https://gbif.github.io/dwc-dp/qrg/#Survey) table includes the Humbolt extension terms.
+Modelling the information the **Darwin Core Data Package** (DwC-DP) will be similar. Everything can be included the survey table. The mapping is the same as DwC-A since the [survey](https://dwc.tdwg.org/dwc-dp/qrg/#Survey) table includes the Humbolt extension terms.
 
 > Note that DwC-DP also offers the possibility to model **protocol separately** from the survey table. You can report the protocol name, description, and references in a protocol table and link the protocol(s) to each survey using a join table called survey protocol.
 > The advantage is that you won’t have to repeat the information for each line of your survey table. Furthermore, the protocol table allows you to capture other types of protocols such as georeferencing protocols.
