@@ -106,13 +106,13 @@ Note that you are very welcome to share additional, structured details for your 
 
 But sometimes life gets in the way and there is no time for the Humboldt extension. If that’s your case, I suggest using at least the [samplingEffort](https://dwc.tdwg.org/terms/#dwc:samplingEffort) term in the event table and the [recordedBy](https://dwc.tdwg.org/terms/#dwc:recordedBy) term in the occurrence table.
 
-Once again, the information the **Darwin Core Data Package** (DwC-DP) will be similar. Everything can be included the survey table. The mapping is the same as DwC-A since the [survey](https://gbif.github.io/dwc-dp/qrg/#Survey) table includes the Humbolt extension terms.
+Once again, the information the **Darwin Core Data Package** (DwC-DP) will be similar. Everything can be included the survey table. The mapping is the same as DwC-A since the [survey](https://dwc.tdwg.org/dwc-dp/qrg/#Survey) table includes the Humbolt extension terms.
 
 > Note that you can decide to make your DwC-DP a bit more complicated (or smart depending on how you look at it) should you wish to.
 > You can do so in two ways:
 >
-> * Adding an [Agent](https://gbif.github.io/dwc-dp/qrg/#Agent) and a [Survey Agent Role](https://gbif.github.io/dwc-dp/qrg/#Survey%20Agent%20Role) tables
-> * Adding a [Protocol](https://gbif.github.io/dwc-dp/qrg/#Protocol) table.
+> * Adding an [Agent](https://dwc.tdwg.org/dwc-dp/qrg/#Agent) and a [Survey Agent Role](https://dwc.tdwg.org/dwc-dp/qrg/#Survey%20Agent%20Role) tables
+> * Adding a [Protocol](https://dwc.tdwg.org/dwc-dp/qrg/#Protocol) table.
 >
 > 
 > If you were to make an Agent table, you would need to list in the table the people that performed the survey (one per row) and link these people to the Survey table by specifying their role in the Survey Agent Role table.
@@ -126,7 +126,7 @@ Once again, the information the **Darwin Core Data Package** (DwC-DP) will be si
 > * You want to be **specific** about the **role** of each agent in the survey.
 > * You really like relational databases and would like to make the modelling as efficient as possible.
 > 
-> You could also make a protocol table containing the effort protocol. You would need to make one row for each distinct protocol and link the surveys to the protocols via the [samplingEffortProtocol_fk](https://gbif.github.io/dwc-dp/qrg/#Survey__samplingEffortProtocol_fk) field.
+> You could also make a protocol table containing the effort protocol. You would need to make one row for each distinct protocol and link the surveys to the protocols via the [samplingEffortProtocol_fk](https://dwc.tdwg.org/dwc-dp/qrg/#Survey__samplingEffortProtocol_fk) field.
 >
 > **When would you want to use a protocol table?** I suggest making a separate protocol table if you meet one of these criteria:
 > * You would like to share multiple types of protocols (for example survey or georeferencing protocols)
