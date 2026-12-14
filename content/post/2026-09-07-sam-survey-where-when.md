@@ -126,7 +126,7 @@ In the **Humboldt extension** table, you can map the following:
 
 If you intend to report vegetation cover, you can do so with the [verbatimSiteDescriptions](https://rs.tdwg.org/eco/terms/verbatimSiteDescriptions) term in the Humboldt extension or in another extension such as [measurmentOrFacts](https://rs.gbif.org/extension/dwc/measurements_or_facts_2025-07-10.xml) or [relevé](https://docs.gbif.org/guide-publishing-survey-data/en/#relevé-extension). See [this chapter](https://docs.gbif.org/guide-publishing-survey-data/en/#vegetation-cover) in Kate’s guide for more information.
 
-In the **Darwin Core Data Package** (DwC-DP), you will also need at least two tables: the [**event**](https://gbif.github.io/dwc-dp/qrg/#Event) and the [**survey**](https://gbif.github.io/dwc-dp/qrg/#Survey) table. In this instance, the mapping is the same as with DwC-A as the event tables in both models contain the same terms and the survey table includes the Humbolt extension terms.
+In the **Darwin Core Data Package** (DwC-DP), you will also need at least two tables: the [**event**](https://dwc.tdwg.org/dwc-dp/qrg/#Event) and the [**survey**](https://dwc.tdwg.org/dwc-dp/qrg/#Survey) table. In this instance, the mapping is the same as with DwC-A as the event tables in both models contain the same terms and the survey table includes the Humbolt extension terms.
 
 Kate modelled Sam’s data for us both in DwC-A and DwC-DP, thank you Kate!
 
