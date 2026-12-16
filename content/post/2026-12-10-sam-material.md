@@ -46,7 +46,7 @@ Together, we were [introduced to SAM data](https://data-blog.gbif.org/post/sam-i
 
 > NB: This series is meant to be lightweight and fun to provide an introduction to SAM topics. For comprehensive approach, please check out [Kate’s excellent guide](https://docs.gbif.org/guide-publishing-survey-data/en/) (note that the guide has recently been updated and now contains very detailed examples).
 
-At the time of this post, it is December and where I live, in Denmark. Many people temporarily migrate south where sun still exists (or so I have heard). For the rest of us stuck here, there are always [gløgg](https://en.wikipedia.org/wiki/Glögg), [ableskiver](https://en.wikipedia.org/wiki/Æbleskiver) and Christmas celebrations.
+At the time of this post, it is December and where I live, in Denmark, many people temporarily migrate south where sun still exists (or so I have heard). For the rest of us stuck here, there are always [gløgg](https://en.wikipedia.org/wiki/Glögg), [ableskiver](https://en.wikipedia.org/wiki/Æbleskiver) and Christmas celebrations.
 
 And for the festive occasion, here is [a little present](https://doi.org/10.35035/sam-comic) for you. My colleague Javier helped me turn the first SAM blogpost into a printable comic. I even made a Marie character to narrate the story. Javier wrote instructions on how to print and assemble the comic yourself. I hope you enjoy it. Let me know if you print it!
 
