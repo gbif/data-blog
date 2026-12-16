@@ -117,7 +117,7 @@ The same fields are available in the **survey** table in the **DwC-D**P model.
 
 Note that if the samples have individual digital records, you can give even more information, see the next quest for more information.
 
-    <img align="center" src="/post/2026-12-10-sam-material/grscicoll.png" alt="Global Registry of Scientific Collections logo" width="300"/>
+<img align="center" src="/post/2026-12-10-sam-material/grscicoll.png" alt="Global Registry of Scientific Collections logo" width="300"/>
     
 > Perhaps some of you already know this but I am responsible for coordinating the [Global Registry of Scientific Collections](https://scientific-collections.gbif.org/) (GRSciColl) which aims to document physical scientific collections around the world.
 > 
