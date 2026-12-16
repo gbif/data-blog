@@ -137,7 +137,7 @@ Making occurrences will be its own separate blog post so I won’t go in the det
 * If you would like to use the **DwC-DP** model, you don’t technically need to make occurrences, you can use the **material** table only.
     * However, I strongly advise you **make occurrences anyway** so the data can be displayed in GBIF maps and dashboards.
 * Whether you use **DwC-A** or **DwC-DP**, you will need to define the type of material for each record:
-    * In **DwC-A** this means using the [basisOfRecord](https://dwc.tdwg.org/terms/#dwc:basisOfRecord_ field in the occurrence table.
+    * In **DwC-A** this means using the [basisOfRecord](https://dwc.tdwg.org/terms/#dwc:basisOfRecord) field in the occurrence table.
     * In **DwC-DP** you should use the fields [materialEntityCategory](https://dwc.tdwg.org/dwc-dp/qrg/#Material__materialEntityCategory) and [materialEntityType](https://dwc.tdwg.org/dwc-dp/qrg/#Material__materialEntityCategory) in the **material** table.
 * You can specify where the specimen is located using the collection and institution code and identifier fields in the **occurrence** table for **DwC-A** and in the **material** table for **DwC-DP**. Don’t forget to make sure the collections and institution referenced are described on [GRSciColl](https://scientific-collections.gbif.org/).
 
