@@ -56,7 +56,7 @@ The **dwc:scientificNameID** is meant to identify the name alone and ideally use
 
 The **dwc:taxonConceptID** on the other hand is meant to identify the taxon concept regardless of which name is being used. [Avibase](https://avibase.bsc-eoc.org/avibase.jsp)IDs (like `D3A260BCA65503C6` for https://avibase.ca/D3A260BC) are a perfect fit for example. Even though we do not make use of them much, they could be used to identify identical concepts. 
 
-**NB:** The values in the **dwc:taxonID** field for the [GBIF Backbone taxonomy checklist](https://doi.org/10.15468/39omei) correspond to the GBIF taxon keys used in species pages (like `https://www.gbif.org/species/2433753`) and to filter for GBIF occurrences (like `https://www.gbif.org/occurrence/search?taxon_key=2433753`). For any other checklist, the **dwc:taxonID** are likely to be different and unrelated to GBIF taxon keys. You can use any identifier in your own checklist.
+**NB:** The values in the **dwc:taxonID** field of a checklist identify taxa within that checklist. For example, the legacy [GBIF Backbone taxonomy checklist](https://doi.org/10.15468/39omei) uses numeric keys, while the default COL XR taxonomy uses different identifiers, such as [`72PQL`](https://www.gbif.org/taxon/72PQL) for *Lutra lutra*. Use the key for the taxonomy selected when [filtering occurrences](https://www.gbif.org/occurrence/search?taxon_key=72PQL). You can use any identifier in your own checklist.
 
 ## Relationship between those fields in two specific cases: circumscriptions and misapplied names
 

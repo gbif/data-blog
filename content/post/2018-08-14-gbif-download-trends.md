@@ -52,13 +52,13 @@ If you would like to bookmark a result or graph to share with others, you can vi
 For the graphs above, I decided that it would be more meaningful to roll up downloads **below** the queried taxonomic level.  
 
 * If a user downloaded 5 different bird species as once, this would count as **1 download** for Aves and **1 download** for each of the species downloaded. 
-* If a user **only typed in Aves** in the [occurrence download interface](https://www.gbif.org/occurrence/search?taxon_key=212) and not any other species. This would only count as 1 download for Aves and **0 downloads for all bird species**. 
+* If a user **only typed in Aves** in the [occurrence download interface](https://www.gbif.org/occurrence/search?taxon_key=V2) and not any other species. This would only count as 1 download for Aves and **0 downloads for all bird species**.
 * Similarly, if a user only typed the order **Passeriformes** into the search, this would count as 1 download for **Passeriformes** and 1 download for **Aves**, but **0 downloads** for all the species, families, and genera within Passeriformes.
 
 It is possible, but not as easy, to get data from GBIF without generating a download. In fact users can stream data using the GBIF occurrence api without ever generating a download. Currently users can "download" 200k-long chunks of occurrence data without generating a download by using the api. This can be done in [rgbif](https://cran.r-project.org/web/packages/rgbif/index.html). 
 
 ```r
-rgbif::occ_search(taxonKey=212, limit=200000) # get the first 200k records of Aves
+rgbif::occ_search(taxonKey="V2", limit=200000) # get the first 200k records of Aves
 ```
 
 If someone got their  data using the api in this way, we would not be able to track it currently. Presumably, though, the large majority of users are getting their data directly through the [web interface](https://www.gbif.org/occurrence/search). 

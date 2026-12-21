@@ -51,10 +51,10 @@ map_fetch()
 
 <img src="images/dot_map.png" alt="" width="70%"/>
 
-It is possible to make static maps that look like default [occurrence search](https://www.gbif.org/occurrence/map?taxon_key=212) maps. See the maps api page for [available styles](https://tile.gbif.org/ui/). 
+It is possible to make static maps that look like default [occurrence search](https://www.gbif.org/occurrence/map?taxon_key=V2) maps. See the maps api page for [available styles](https://tile.gbif.org/ui/).
 
 ```R 
-map_fetch(taxonKey=212,style="scaled.circles",base_sytle="gbif-light")
+map_fetch(taxonKey="V2",style="scaled.circles",base_style="gbif-light")
 ```
 
 <img src="images/gbif-light-scaled-circles-birds.png" alt="" width="70%"/>
@@ -71,7 +71,7 @@ map_fetch(hexPerTile=200,style="green.poly",base_style="gbif-dark",bin="hex")
 There is the option to plot with polar or arctic projections. For example, penguin records. 
 
 ```R 
-map_fetch(srs='EPSG:3031',taxonKey=7190978,style='glacier.point', base_style="gbif-dark")
+map_fetch(srs='EPSG:3031',taxonKey="44K",style='glacier.point', base_style="gbif-dark")
 ```
 
 <img src="images/artic-peguins-glacier-point-gbif-dark.png" alt="" width="70%"/>
@@ -182,7 +182,7 @@ map_fetch(x=1:5) # no tiles exist past 2, so blank images are returned
 All specimen bird records from the year 2000.
 
 ```R 
-map_fetch(taxonKey=212, basisOfRecord="PRESERVED_SPECIMEN", year=2000,style="classic-noborder.poly")  
+map_fetch(taxonKey="V2", basisOfRecord="PRESERVED_SPECIMEN", year=2000,style="classic-noborder.poly")
 ```
 
 <img src="images/eBird.png" alt="" width="70%"/>
@@ -223,7 +223,7 @@ library(ggplot2)
 library(sf)
 library(rnaturalearth)
 
-# occ_download(pred_default(),pred(taxonKey,"1427067"),format="SIMPLE_CSV")
+# occ_download(pred_default(),pred("taxonKey","Q2M4"),format="SIMPLE_CSV")
 
 worldmap <- ne_countries(scale = 'medium', type = 'map_units',returnclass = 'sf')
 
@@ -249,12 +249,14 @@ See [ggplot2](https://ggplot2.tidyverse.org/reference/ggsf.html) docs for more.
 
 Since the GBIF maps API was designed to work as an interactive map, it can be used with [leaflet](https://rstudio.github.io/leaflet/). 
 
+When using COL XR taxon keys directly with the maps API, include the COL XR `checklistKey`.
+
 ```R 
 library(leaflet)
 
 leaflet() %>% 
   addTiles() %>%
-  addTiles(urlTemplate='https://api.gbif.org/v2/map/occurrence/density/{z}/{x}/{y}@1x.png?style=scaled.circles&taxonKey=5219404') 
+  addTiles(urlTemplate='https://api.gbif.org/v2/map/occurrence/density/{z}/{x}/{y}@1x.png?style=scaled.circles&taxonKey=4CGXP&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b')
 
 ```
 

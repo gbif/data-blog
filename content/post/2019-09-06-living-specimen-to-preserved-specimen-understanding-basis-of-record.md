@@ -32,7 +32,7 @@ sequenceDiagrams:
 ---
 
  
-Recently a user noticed that there were **Asian Red Pandas** (Ailuridae) occurring in [North America](https://www.gbif.org/occurrence/map?basis_of_record=PRESERVED_SPECIMEN&country=US&taxon_key=9673), and wondered if someone had made a mistake. When an occurrence observation comes from a **zoo** or **botanical garden**, it is usually considered a [living specimen](https://dwc.tdwg.org/terms/#livingspecimen), but when it comes from a museum it is usually called a [preserved specimen](https://dwc.tdwg.org/terms/#preservedspecimen). This label helps users remove records that they might not want, which come from zoos. 
+Recently a user noticed that there were **Asian Red Pandas** (Ailuridae) occurring in [North America](https://www.gbif.org/occurrence/map?basis_of_record=PRESERVED_SPECIMEN&country=US&taxon_key=65J), and wondered if someone had made a mistake. When an occurrence observation comes from a **zoo** or **botanical garden**, it is usually considered a [living specimen](https://dwc.tdwg.org/terms/#livingspecimen), but when it comes from a museum it is usually called a [preserved specimen](https://dwc.tdwg.org/terms/#preservedspecimen). This label helps users remove records that they might not want, which come from zoos.
 
 <!--more-->
  

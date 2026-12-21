@@ -69,7 +69,7 @@ Once we had to delete a dataset since all the occurrences were in the future. Th
 ![what not to share on GBIF](/post/2022-10-28-which-data-can-be-shared-through-GBIF-and-what-cannot/dontshare_edit.png)
 
 :x:**Examples of data that does not fit in GBIF** (the list is not exhaustive)
-* observations of humans (although they [occasionally](https://www.gbif.org/occurrence/search?taxon_key=2436436) make their way into citizen science and collections datasets)
+* observations of humans (although they [occasionally](https://www.gbif.org/occurrence/search?taxon_key=6MB3T) make their way into citizen science and collections datasets)
 * datasets based on data extracted from GBIF and somehow modified or cleaned
 * species occurrences in extraction blanks and PCR negatives from DNA-derived occurrence datasets
 * future occurrences (like the example above)

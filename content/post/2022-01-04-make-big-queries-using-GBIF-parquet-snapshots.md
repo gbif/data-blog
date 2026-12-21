@@ -73,7 +73,7 @@ Only certain [dplyr verbs](https://arrow.apache.org/docs/r/articles/dataset.html
 
 It is sometimes hard to predict what type of queries will run quickly. I have found that anything that does not aggregate to a count, will tend to run more **slowly**. 
 
-The query below takes longer to run. It returns around [23 records](https://www.gbif.org/occurrence/search?country=BW&has_coordinate=true&has_geospatial_issue=false&taxon_key=5&license=CC0_1_0&license=CC_BY_4_0). 
+The query below takes longer to run. It returns around [23 records](https://www.gbif.org/occurrence/search?country=BW&has_coordinate=true&has_geospatial_issue=false&taxon_key=F&license=CC0_1_0&license=CC_BY_4_0).
 
 ```r
 # runs relatively slowly

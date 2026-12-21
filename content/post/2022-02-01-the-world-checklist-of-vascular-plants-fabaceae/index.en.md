@@ -52,7 +52,7 @@ After incorporating WCVP:(Fabaceae) into the GBIF taxonomic backbone, around **5
 
 ![](images/legume_occ.svg)
 
-There are still around [200K Legume occurrences](https://www.gbif.org/occurrence/search?has_coordinate=true&has_geospatial_issue=false&issue=TAXON_MATCH_HIGHERRANK&taxon_key=5386)
+There are still around [200K Legume occurrences](https://www.gbif.org/occurrence/search?has_coordinate=true&has_geospatial_issue=false&issue=TAXON_MATCH_HIGHERRANK&taxon_key=623QT)
  that get flagged as matching at a higher rank. More than **50%** (140K) of these higher rank matches however are **varieties** or **subspecies** that get moved to a species level rank because of a missing name in the GBIF backbone (or misspelling, missing authorship ect.). 
 
 Decreasing the number of [higher-rank matches](https://data-blog.gbif.org/post/issues-and-flags/) is a way for GBIF to measure if the taxonomic backbone is improving. There are cases, however, when adding more names to a group can actually **increase** the number higher-rank matches in GBIF. 

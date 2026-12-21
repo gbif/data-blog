@@ -241,7 +241,7 @@ library(gbifrules)
 library(rgbif)
 # Ambystoma mexicanum
 # occ_download(
-# pred("taxonKey","2431950"),
+# pred("taxonKey","CQ4M"),
 # pred_default(),
 # format = "SIMPLE_CSV"
 # )

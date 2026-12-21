@@ -103,8 +103,10 @@ The term `isExtinct` is not always reliable for more **recently extinct** specie
 
 Here are some examples of how to use `iucnRedListCategory` to search for extinct species and occurrences with **rgbif** and the API: 
 
+The occurrence search uses the COL XR key; `name_usage()` and the v1 species API example use the legacy GBIF Backbone key.
+
 ```r
-occ_search(taxonKey=2422444,iucnRedListCategory="EX")
+occ_search(taxonKey="3PLD3",iucnRedListCategory="EX")
 name_usage(2422444,data="iucnRedListCategory")
 # occ_download(pred(iucnRedListCategory,"EX"))
 ```

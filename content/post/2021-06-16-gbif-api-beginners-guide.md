@@ -33,6 +33,8 @@ sequenceDiagrams:
 
 This a **GBIF API** beginners guide. 
 
+> The v1 species API examples below use the legacy GBIF Backbone Taxonomy. For COL XR identifiers and current occurrence-search examples, see [the taxonomy migration guide](/post/catalogue-of-life-taxonomic-backbone/).
+
 The [GBIF API technical documentation](https://www.gbif.org/developer/summary) might be a bit confusing if you have never used an API before. The goal of this guide is to introduce the GBIF API to a semi-technical user who may have never used an API before.  
 
 The purpose of the GBIF API is to give users access to GBIF databases in a **safe way**. The GBIF API also allows [GBIF.org](https://www.gbif.org/) and [rgbif](https://github.com/ropensci/rgbif) to function. 
@@ -127,7 +129,7 @@ https://<b><span style="color:#73B273">api.gbif.org/v1</span></b>/<span style="c
 </a></small><br>Will give back a list of vascular plant species information. This will just be the first 20 records, so it is not very useful.<br>
 </p></div>
 
-You can make use of the **limit** parameter to get back more results, **but only up to 1000 at a time**. This is because these results are usually held in a memory cache on GBIF servers. This design decision helps GBIF.org run more quickly. These [20 results](https://www.gbif.org/occurrence/search?taxon_key=7707728) should load quickly. And these [100 results](https://www.gbif.org/occurrence/search?taxon_key=7707728&limit=100) should load more slowly.
+You can make use of the **limit** parameter to get back more results, **but only up to 1000 at a time**. This is because these results are usually held in a memory cache on GBIF servers. This design decision helps GBIF.org run more quickly. These [20 results](https://www.gbif.org/occurrence/search?taxon_key=TP) should load quickly. And these [100 results](https://www.gbif.org/occurrence/search?taxon_key=TP&limit=100) should load more slowly.
 
 <div class="w3-panel w3-card"><p>
 https://<b><span style="color:#73B273">api.gbif.org/v1</span></b>/<span style="color:#CD915E"><b>species</b></span>/<span style="color:#3498DB"><b>search</b></span><span style="color:#231F20">?<b>rank</b></span>=<span style="color:#d62d20"><b>SPECIES</b></span>&<span style="color:#231F20"><b>highertaxon_key</b></span>=<span style="color:#d62d20"><b>212</b></span>&</span><span style="color:#231F20"><b>limit</b></span>=<span style="color:#d62d20"><b>100</b></span><br>

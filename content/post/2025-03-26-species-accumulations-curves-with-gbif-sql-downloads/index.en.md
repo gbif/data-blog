@@ -50,6 +50,8 @@ The total number of occurrences for Amphibia are also plotted as variably-sized 
 
 Below I will show how I created this curve using GBIF SQL downloads and R.
 
+The queries below use COL XR identifiers; the figures use the original download and may differ from new results.
+
 ``` r
 library(rgbif)
 
@@ -66,7 +68,7 @@ WHERE \"year\" > 1969 AND \"year\" < 2025
   AND hasgeospatialissues = FALSE
   AND speciesKey IS NOT NULL
   AND countryCode IS NOT NULL
-  AND classKey = 131
+  AND classKey = 'PH'
   AND basisOfRecord != 'FOSSIL_SPECIMEN'
   AND taxonrank = 'SPECIES'
 GROUP BY 
@@ -81,7 +83,7 @@ Short explanation of the SQL above:
 
 -   We select the columns we want from the big +400 column `occurrence` table
 -   We filter the data to only include records from 1970 to 2024
--   `131` is the classKey for **Amphibia**
+-   `PH` is the COL XR classKey for **Amphibia**
 -   We remove fossils
 
 This will return of a table with occurrence counts the columns `year`, `countrycode`, `speciesKey`, `scientificname`, and `occ_count`.
@@ -163,7 +165,7 @@ WHERE \"year\" > 1969 AND \"year\" < 2025
   AND hasgeospatialissues = FALSE
   AND speciesKey IS NOT NULL
   AND countryCode IS NOT NULL
-  AND classKey = 131
+  AND classKey = 'PH'
   AND basisOfRecord != 'FOSSIL_SPECIMEN'
   AND taxonrank = 'SPECIES'
 GROUP BY 
