@@ -33,7 +33,7 @@ sequenceDiagrams:
   options: ''
 ---
 
-Recently [GBIF.org](https://www.gbif.org/occurrence/search?occurrenceStatus=present) has updated the default taxonomy it uses to organize occurrence records to the [Catalogue of Life Extended Release](https://www.catalogueoflife.org/building/releases) (COL XR). The [GBIF backbone](https://doi.org/10.15468/39omei)
+Recently [GBIF.org](https://www.gbif.org/occurrence/search?occurrenceStatus=detected) has updated the default taxonomy it uses to organize occurrence records to the [Catalogue of Life Extended Release](https://www.catalogueoflife.org/building/releases) (COL XR). The [GBIF backbone](https://doi.org/10.15468/39omei)
 was last updated in 2023, and **will not be updated again**. We encourage users of our APIs to [migrate towards](https://techdocs.gbif.org/en/data-processing/taxonomy-interpretation) using the COL XR, namely by switching the **checklistKey** parameter to `checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b`.
 
 {{< vimeo 1029184370 >}}
@@ -47,13 +47,13 @@ The COL XR is a more up-to-date and comprehensive taxonomy than the GBIF backbon
 GBIF.org has already switched to using the COL XR as the default. So now when you search for occurrences on GBIF.org you are seeing them organized against the taxonomy from COL XR instead of the out-of-date GBIF backbone. For example, the GBIF backbone taxonKey for ***Calopteryx splendens* (Harris, 1780)** is **1427067**.
 
 An old occurrence search link without the checklistKey parameter will return **nothing**: 
-https://www.gbif.org/occurrence/search?occurrenceStatus=present&taxonKey=1427067
+https://www.gbif.org/occurrence/search?occurrenceStatus=detected&taxonKey=1427067
 
 However, if you add the checklistKey for old GBIF backbone you will get the old results:
-https://www.gbif.org/occurrence/search?occurrenceStatus=present&taxonKey=1427067&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c
+https://www.gbif.org/occurrence/search?occurrenceStatus=detected&taxonKey=1427067&checklistKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c
 
 If however, you use the COL XR taxonKey for ***Calopteryx splendens* (Harris, 1780)** which is **Q2M4** you will get the newly organized results:
-https://www.gbif.org/occurrence/search?occurrenceStatus=present&taxonKey=Q2M4
+https://www.gbif.org/occurrence/search?occurrenceStatus=detected&taxonKey=Q2M4
 
 If there is no difference between the GBIF backbone and COL XR taxonomies for a given taxon, the results will be the same. 
 

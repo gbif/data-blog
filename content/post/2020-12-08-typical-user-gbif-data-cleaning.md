@@ -80,7 +80,7 @@ gbif_download %>%
   occ_download_get() %>%
   occ_download_import() %>%
   setNames(tolower(names(.))) %>% # set lowercase column names to work with CoordinateCleaner
-  filter(occurrencestatus  == "PRESENT") %>%
+  filter(occurrencestatus  == "DETECTED") %>%
   filter(!basisofrecord %in% c("FOSSIL_SPECIMEN","LIVING_SPECIMEN")) %>%
   filter(year >= 1900) %>% 
   filter(coordinateprecision < 0.01 | is.na(coordinateprecision)) %>% 
@@ -166,17 +166,17 @@ The following things will be removed:
 2. **Coordinate invalid** : GBIF is unable to interpret the coordiantes. 
 2. **Coordinate out of range** : The coordinates are outside of the range for decimal lat/lon values ((-90,90), (-180,180)).
 
-You can do this on the [web portal](https://www.gbif.org/occurrence/search?has_coordinate=true&has_geospatial_issue=false&occurrence_status=present). 
+You can do this on the [web portal](https://www.gbif.org/occurrence/search?has_coordinate=true&has_geospatial_issue=false&occurrence_status=detected).
 
 ## Absence data
 
-GBIF now has a field called **occurrence status**, which will tell you whether an occurrence is a presence or absence. 
+GBIF has a field called **occurrence status**, which indicates whether an occurrence was detected or not detected.
 
 ```R
 gbif_download %>%
-filter(occurrenceStatus  == "PRESENT")
+filter(occurrenceStatus  == "DETECTED")
 ```
-You can also do this on the [web portal](https://www.gbif.org/occurrence/search?occurrence_status=present&q=) before downloading. 
+You can also do this on the [web portal](https://www.gbif.org/occurrence/search?occurrence_status=detected&q=) before downloading.
 
 
 ## Fossils and living specimens
@@ -197,7 +197,7 @@ gbif_download %>%
 filter(year >= 1900)
 ``` 
 
-You can also do this on the [web portal](https://www.gbif.org/occurrence/search?year=1900,2020&occurrence_status=present) before downloading.
+You can also do this on the [web portal](https://www.gbif.org/occurrence/search?year=1900,2020&occurrence_status=detected) before downloading.
 
 ## High uncertainty
 

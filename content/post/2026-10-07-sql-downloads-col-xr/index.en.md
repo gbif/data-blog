@@ -139,9 +139,9 @@ GROUP BY genus
 
 Excluding authorship means there might be **homonym issues**, so it is usually a better idea to always use COL taxon keys or use a more complex query like `WHERE class = 'Mammalia' AND genus = 'Puma'`.
 
-## Additional up-coming changes expected for the occurrence table
+## Occurrence status vocabulary
 
-In the near future, the column `OccurrenceStatus` with values "Present" and "Absent" will be changed to "Detected" and "NotDetected". 
+In November 2026, the `OccurrenceStatus` vocabulary changed from "Present" and "Absent" to "Detected" and "NotDetected". The corresponding API enum values are `DETECTED` and `NOT_DETECTED`.
 
 ## More information
 

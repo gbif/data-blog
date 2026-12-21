@@ -127,7 +127,7 @@ Notes:<br>
 
 >**Suggested answer:**<br>
 ><br>
-> 1. Start from an [occurrence search](https://www.gbif.org/occurrence/search?occurrence_status=present&q=)<br>
+> 1. Start from an [occurrence search](https://www.gbif.org/occurrence/search?occurrence_status=detected&q=)<br>
 > 2. In the "advanced" filter options, use the "Administrative areas (gadm.org)" filter, and select the entry for "Azores"<br>
 _In this particular example, the gadm.org administrative areas filter is possibly the best filter option. But depending on the search interest and geographic area, other possibilities like polygon, bounding box, or drag-dropping a geojson shape file onto the occurrence map may be equally well or better suited_. <br>
 > 3. Once the filter is applied, go to the download tab, log in, and select "species list" as the download format<br>

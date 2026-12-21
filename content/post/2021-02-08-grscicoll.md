@@ -52,7 +52,7 @@ First of all, here are a few facts about GrSciColl today, at the start of 2021:
 * About half of the institutions, 67% of the collections and 77% of the staff entries are synchronized with [Index Herbariorum](http://sweetgum.nybg.org/science/ih/).
 * In addition to that, over 1,500 collections were created or updated by [iDigBio](https://www.idigbio.org/portal/collections).
 * Whenever possible, institutions and collections are linked to GBIF occurrences. See for example, [the National Fish Collection of South African Institute for Aquatic Biodiversity](https://www.gbif.org/grscicoll/collection/a7d9ed64-4668-41b3-a862-27d87c50bfed/metrics).
-* Currently, around 141 million (72%) [specimen-related occurrence records](https://www.gbif.org/occurrence/search?basis_of_record=PRESERVED_SPECIMEN&basis_of_record=FOSSIL_SPECIMEN&basis_of_record=LIVING_SPECIMEN&occurrence_status=present) link to a GRSciColl entity.
+* Currently, around 141 million (72%) [specimen-related occurrence records](https://www.gbif.org/occurrence/search?basis_of_record=PRESERVED_SPECIMEN&basis_of_record=FOSSIL_SPECIMEN&basis_of_record=LIVING_SPECIMEN&occurrence_status=detected) link to a GRSciColl entity.
 * Institutions can request access to our registry to update and maintain their own institution and collection entries.
 
 But GRSciColl was quite different when we inherited it. Some of these features are the result of our work for the past two years.

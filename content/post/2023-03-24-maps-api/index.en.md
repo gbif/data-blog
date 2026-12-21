@@ -33,7 +33,7 @@ sequenceDiagrams:
 
 > This article is an adapted version of the rgbif article found [here]( https://docs.ropensci.org/rgbif/articles/creating_maps_from_occurrences.html).
 
-It is often useful to create a map from GBIF mediated occurrences. While it is always possible to take a screenshot of map on [gbif.org](https://www.gbif.org/occurrence/map?occurrence_status=present), sometimes a publication quality map is needed. 
+It is often useful to create a map from GBIF mediated occurrences. While it is always possible to take a screenshot of map on [gbif.org](https://www.gbif.org/occurrence/map?occurrence_status=detected), sometimes a publication quality map is needed.
 
 <!--more-->
 
@@ -132,7 +132,7 @@ map_fetch(x=0,gadm_gid="USA",source="adhoc",style="classic.point")
 
 <img src="images/ugly.png" alt="" width="70%"/>
 
-When making maps, the **named parameters**, `taxonKey`, `datasetKey`, `country`, `publishingOrg`,  `publishingCountry`, `year`, and `basisOfRecord` are going to be the easiest to use.  However, It is possible to make "any" map (any [search filter](https://www.gbif.org/occurrence/map?recorded_by=John%20Waller&advanced=1&occurrence_status=present)) using `source=adhoc`. 
+When making maps, the **named parameters**, `taxonKey`, `datasetKey`, `country`, `publishingOrg`,  `publishingCountry`, `year`, and `basisOfRecord` are going to be the easiest to use.  However, It is possible to make "any" map (any [search filter](https://www.gbif.org/occurrence/map?recorded_by=John%20Waller&advanced=1&occurrence_status=detected)) using `source=adhoc`.
 
 ```R 
 # all occurrences with iucn status critically endangered 

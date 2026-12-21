@@ -358,9 +358,9 @@ Reasons include:<br>
 
 **Individual count invalid** <small>(individual count)</small> <small>[example](https://www.gbif.org/occurrence/search?issue=INDIVIDUAL_COUNT_INVALID)</small><br>Individual count value not parsable into a positive integer.<br><small>**Terms**: dwc:individualCount</small><br>
 
-**Individual count conflicts with occurrence status** <small>(individual count)</small> <small>[example](https://www.gbif.org/occurrence/search?issue=INDIVIDUAL_COUNT_CONFLICTS_WITH_OCCURRENCE_STATUS)</small><br>The values given for the individual count and for the status of the occurrence (present/absent) contradict each other (e.g. the count is 0 but the status says "present").<br><small>**Terms**: dwc:individualCount, dwc:occurrenceStatus</small><br>
+**Individual count conflicts with occurrence status** <small>(individual count)</small> <small>[example](https://www.gbif.org/occurrence/search?issue=INDIVIDUAL_COUNT_CONFLICTS_WITH_OCCURRENCE_STATUS)</small><br>The values given for the individual count and for the status of the occurrence (detected/not detected) contradict each other (e.g. the count is 0 but the status says "Detected").<br><small>**Terms**: dwc:individualCount, dwc:occurrenceStatus</small><br>
 
-**Occurrence status inferred from individual count** <small>(occurrence status)</small> <small>[example](https://www.gbif.org/occurrence/search?issue=OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT)</small><br>The present/absent status of the occurrence was inferred from the individual count value because no status value was supplied explicitly. An individual count of 0 is interpreted as status="absent", a value > 0 as "present"<br><small>**Terms**: dwc:individualCount, dwc:occurrenceStatus</small><br>
+**Occurrence status inferred from individual count** <small>(occurrence status)</small> <small>[example](https://www.gbif.org/occurrence/search?issue=OCCURRENCE_STATUS_INFERRED_FROM_INDIVIDUAL_COUNT)</small><br>The occurrence status was inferred from the individual count value because no status value was supplied explicitly. An individual count of 0 is interpreted as status="NotDetected", a value > 0 as "Detected"<br><small>**Terms**: dwc:individualCount, dwc:occurrenceStatus</small><br>
 
 **References URI invalid** <small>(uri)</small> <small>[example](https://www.gbif.org/occurrence/search?issue=REFERENCES_URI_INVALID)</small><br>The references URL cannot be resolved, and may be malformed or contain invalid characters. If there is more than one URL, the values have to be separated by a pipe symbol "|".<br><small>**Terms**: dc:references</small><br>
 
@@ -369,7 +369,7 @@ Reasons include:<br>
 **Interpretation error** <small>(interpretation)</small> <small>[example](https://www.gbif.org/occurrence/search?issue=INTERPRETATION_ERROR)</small><br>An error occurred during interpretation, leaving the record interpretation incomplete.<br><small>**Terms**: GBIF interpretation</small><br>
 
 **Occurrence status inferred from Basis Of Record**  <small>(interpretation)</small> <small>[example](https://www.gbif.org/occurrence/search?issue=OCCURRENCE_STATUS_INFERRED_FROM_BASIS_OF_RECORD)</small>
-<br>The occurrence status of preserved specimens (museum specimens) is assumed to be "present" (not absent). With other records occurrence status is usually inferred from from dwc:individualCount.<br><small>**Terms**: GBIF interpretation,  dwc:individualCount</small><br>
+<br>The occurrence status of preserved specimens (museum specimens) is assumed to be "Detected". With other records occurrence status is usually inferred from from dwc:individualCount.<br><small>**Terms**: GBIF interpretation,  dwc:individualCount</small><br>
 
 
 ## Checklists issues and flags [Edit from 2023-01-19]
